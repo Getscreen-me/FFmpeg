@@ -1,3 +1,8 @@
+# Сборка утилиты ffmpeg для storage и публикация её в Package Registry этого
+# проекта: generic package "ffmpeg" версии BRANCH_NAME (тег FFmpeg), файл ffmpeg.
+# Пайплайн joint/nodes (release-nodes) берёт готовый пакет версии FFMPEG_VERSION
+# и сам эту сборку не запускает: при смене версии FFmpeg сначала запустить этот
+# пайплайн с новым тегом, затем поменять FFMPEG_VERSION в joint/nodes.
 variables:
   BRANCH_NAME:
     value: "n9.0"
@@ -9,7 +14,6 @@ workflow:
   rules:
     # аналог workflow_dispatch: только ручной запуск из веб-интерфейса
     - if: $CI_PIPELINE_SOURCE == "web"
-    - if: $CI_PIPELINE_SOURCE == "pipeline"
 
 build:
   stage: build
