@@ -5,7 +5,7 @@
 # пайплайн с новым тегом, затем поменять FFMPEG_VERSION в joint/nodes.
 variables:
   BRANCH_NAME:
-    value: "n9.0"
+    value: "n9.1"
     description: "Ветка или тег FFmpeg для сборки"
   GIT_DEPTH: "0"                       # аналог fetch-depth: 0
   GIT_FETCH_EXTRA_FLAGS: "--tags --force"  # аналог fetch-tags: true

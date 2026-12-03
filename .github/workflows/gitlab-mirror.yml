@@ -47,7 +47,7 @@ jobs:
           if [ "${{ github.ref_type }}" = "tag" ]; then
             tags="${{ github.ref_name }}"
           else
-            tags="n9.0"
+            tags="n9.1"
           fi
 
           for tag in $tags; do

@@ -6,7 +6,7 @@ on:
       branch-name:
         required: true
         type: string
-        default: n9.0
+        default: n9.1
 
 jobs:
   build:
